@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kontroll",
+    "namn": "Kontrollcirkeln",
+    "kort": "Dela upp det som stör i det du kan och inte kan påverka.",
+    "ikon": "circle-dot",
+    "lektioner": ["S1"],
+    "steg": [
+      { "type": "text", "key": "stor", "fraga": "Vad stör dig just nu?", "hjalp": "Skriv fritt. Gärna flera saker, en per rad." },
+      { "type": "kontroll", "key": "cirkel" }
+    ],
+    "avslut": { "text": "Du har makt över ditt sinne, inte över yttre händelser.", "av": "Marcus Aurelius, fritt" }
+  },
+  {
+    "id": "hindret",
+    "namn": "Vänd hindret",
+    "kort": "Det som står i vägen blir vägen.",
+    "ikon": "mountain",
+    "lektioner": ["S3", "J8"],
+    "steg": [
+      { "type": "text", "key": "hinder", "fraga": "Vad är hindret?" },
+      { "type": "text", "key": "kansla", "fraga": "Vad känner du inför det?", "kort": true },
+      { "type": "choice", "key": "formaga", "fraga": "Vilken förmåga kan det här träna?", "alternativ": ["Tålamod", "Mod", "Ärlighet", "Att be om hjälp", "Att lära ut", "Att hantera stress", "Att släppa kontroll"], "fritt": true },
+      { "type": "text", "key": "tolkning", "fraga": "Hur skulle en mer välvillig tolkning låta?", "hjalp": "Inte en skönmålning. Bara en som också är sann." },
+      { "type": "text", "key": "steg", "fraga": "Vilket litet steg kan du ta?", "kort": true }
+    ],
+    "avslut": { "text": "Det som hindrar handlingen driver handlingen framåt.", "av": "Marcus Aurelius, fritt" }
+  },
+  {
+    "id": "tolkning",
+    "namn": "Ompröva tolkningen",
+    "kort": "Träna din perception. Skilj på händelse och etikett.",
+    "ikon": "eye",
+    "lektioner": ["S2"],
+    "steg": [
+      { "type": "scale", "key": "fore", "fraga": "Hur tungt känns det just nu?", "min": 1, "max": 10, "etiketter": ["lätt", "mycket tungt"] },
+      { "type": "text", "key": "tanke", "fraga": "Skriv tanken precis som den låter i huvudet." },
+      { "type": "choice", "key": "rationell", "fraga": "Är den rationell, om du läser den igen?", "alternativ": ["Ja, helt", "Delvis", "Inte riktigt", "Vet inte"] },
+      { "type": "text", "key": "overdrift", "fraga": "Använder du överdrifter eller metaforer?", "hjalp": "Som ”hela dagen är förstörd” eller ”hen krossade mitt hjärta”. Vilka ord sticker ut?" },
+      { "type": "text", "key": "faktum", "fraga": "Skriv om det som ett nyktert faktum.", "hjalp": "Bara det som en kamera hade kunnat fånga." },
+      { "type": "scale", "key": "efter", "fraga": "Hur tungt känns det nu?", "min": 1, "max": 10, "etiketter": ["lätt", "mycket tungt"] }
+    ],
+    "avslut": { "text": "Välj att inte ta skada, så känner du ingen skada.", "av": "Marcus Aurelius, fritt" }
+  },
+  {
+    "id": "oro",
+    "namn": "Oro-sorteraren",
+    "kort": "Dåtid, nu eller framtid? Sortera oron.",
+    "ikon": "hourglass",
+    "lektioner": ["S8", "S9"],
+    "steg": [
+      { "type": "text", "key": "oro", "fraga": "Vad oroar du dig för?" },
+      { "type": "choice", "key": "tid", "fraga": "Handlar oron om dåtiden, nuet eller framtiden?", "alternativ": ["Dåtiden", "Nuet", "Framtiden"] },
+      { "type": "info", "visaOm": { "key": "tid", "ar": "Dåtiden" }, "text": "Det som hänt kan inte ändras. Men du bestämmer hur du förhåller dig till det nu." },
+      { "type": "text", "visaOm": { "key": "tid", "ar": "Dåtiden" }, "key": "forhalla", "fraga": "Hur vill du förhålla dig till det nu?" },
+      { "type": "text", "visaOm": { "key": "tid", "ar": "Dåtiden" }, "key": "lara", "fraga": "Vad kan du lära av det?" },
+      { "type": "info", "visaOm": { "key": "tid", "ar": "Framtiden" }, "text": "Det här händer bara i din tanke just nu. Om det händer möter du det med samma förnuft som du möter idag med." },
+      { "type": "text", "visaOm": { "key": "tid", "ar": "Framtiden" }, "key": "forbereda", "fraga": "Finns det något du rimligen kan förbereda? Resten får vänta tills det händer, om det händer.", "kort": true },
+      { "type": "kontroll", "visaOm": { "key": "tid", "ar": "Nuet" }, "key": "cirkel", "fran": "oro" },
+      { "type": "breath", "antal": 3, "text": "Tre andetag. Bara det här." },
+      { "type": "text", "key": "nu", "fraga": "Vad behöver göras just nu, i den här stunden?", "kort": true }
+    ],
+    "avslut": { "text": "Det här händer i din tanke, inte i ditt rum." }
+  },
+  {
+    "id": "radsla",
+    "namn": "Rädslan som bränsle",
+    "kort": "Styr om rädslan i stället för att trycka undan den.",
+    "ikon": "flame",
+    "lektioner": ["S4", "J1"],
+    "steg": [
+      { "type": "text", "key": "radd", "fraga": "Vad är du rädd för?" },
+      { "type": "text", "key": "varsta", "fraga": "Vad är det värsta som kan hända, realistiskt?" },
+      { "type": "text", "key": "forbered", "fraga": "Hur kan du förbereda dig?" },
+      { "type": "text", "key": "karlek", "fraga": "Vad skulle kärlek välja här?" },
+      { "type": "text", "key": "steg", "fraga": "Vilket är ett modigt litet steg?", "kort": true }
+    ],
+    "avslut": { "text": "Mod är inte frånvaro av rädsla, utan att handla trots den. Kanske delvis tack vare den." }
+  },
+  {
+    "id": "ilska",
+    "namn": "Ilskan – vad gör jag med den?",
+    "kort": "Låt ilskan gå någonstans som hjälper.",
+    "ikon": "zap",
+    "lektioner": ["S4"],
+    "steg": [
+      { "type": "text", "key": "hande", "fraga": "Vad hände?" },
+      { "type": "text", "key": "frestas", "fraga": "Vad frestas du att göra?" },
+      { "type": "choice", "key": "hjalper", "fraga": "Hjälper det dig eller situationen?", "alternativ": ["Ja", "Nej", "Kanske på kort sikt", "Vet inte"] },
+      { "type": "choice", "key": "uttryck", "fraga": "Välj ett bättre sätt att låta ilskan gå någonstans.", "alternativ": ["Ett lugnt samtal", "Skriva av mig", "Röra på mig", "En promenad", "Något som får mig att släppa taget"], "fritt": true },
+      { "type": "text", "key": "nar", "fraga": "När gör du det?", "kort": true, "hjalp": "Gärna så snart som möjligt." }
+    ],
+    "avslut": { "text": "Ilskan är energi. Nu vet du vart den ska." }
+  },
+  {
+    "id": "tvinga",
+    "namn": "Sluta tvinga",
+    "kort": "Wu wei. Var pressar du, och vad händer om du släpper lite?",
+    "ikon": "waves",
+    "lektioner": ["T1", "T2", "T5", "T6"],
+    "steg": [
+      { "type": "choice", "key": "omrade", "fraga": "Var i livet pressar du just nu?", "alternativ": ["Kontroll av andra", "Kontroll av mig själv", "Prestation", "Ett resultat", "En relation", "Sömn", "Lycka"], "fritt": true },
+      { "type": "text", "key": "slappa", "fraga": "Vad händer om du släpper lite?" },
+      { "type": "text", "key": "struktur", "fraga": "Vad visar situationen faktiskt?", "hjalp": "Som kocken Ding som följde de naturliga linjerna i stället för att hugga. Vad är verklighetens struktur här?" },
+      { "type": "choice", "key": "sakta", "fraga": "Behöver du sakta ner och titta närmare, i stället för att ta i hårdare?", "alternativ": ["Ja", "Kanske", "Nej"] },
+      { "type": "text", "key": "lita", "fraga": "Vad kan du lita på löser sig utan dig?" }
+    ],
+    "avslut": { "text": "Du behöver inte tvinga det här." }
+  },
+  {
+    "id": "granser",
+    "namn": "Mina gränser",
+    "kort": "Mot utbrändhet. Vad är rimligt med den kraft du har?",
+    "ikon": "battery-medium",
+    "lektioner": ["T3", "T4"],
+    "steg": [
+      { "type": "scale", "key": "energi", "fraga": "Hur mycket energi har du idag?", "min": 1, "max": 10, "etiketter": ["slut", "full"] },
+      { "type": "text", "key": "kraver", "fraga": "Vad kräver du av dig själv idag?" },
+      { "type": "choice", "key": "ryttare", "fraga": "Är du din egen hårda ryttare som piskar hästen?", "alternativ": ["Ja", "Lite", "Nej"] },
+      { "type": "text", "key": "rimligt", "fraga": "Vad är rimligt med den kropp, tid och kraft du faktiskt har?" },
+      { "type": "text", "key": "stryka", "fraga": "En sak att stryka eller skjuta upp.", "kort": true }
+    ],
+    "avslut": { "text": "Den som står på tå står inte stadigt.", "av": "Lao Tzu, fritt" }
+  },
+  {
+    "id": "fagel",
+    "namn": "Fågelperspektivet",
+    "kort": "Zooma ut. Hur stort är det här, egentligen?",
+    "ikon": "bird",
+    "lektioner": ["S7"],
+    "steg": [
+      { "type": "text", "key": "situation", "fraga": "Beskriv situationen." },
+      { "type": "zoom" },
+      { "type": "text", "key": "foljder", "fraga": "Vilka långsiktiga följder kan valet få?" },
+      { "type": "text", "key": "annan", "fraga": "Hur ser någon annan på det?" },
+      { "type": "text", "key": "nagon", "fraga": "Känner du någon i en liknande situation som kan hjälpa?", "kort": true },
+      { "type": "text", "key": "valmaende", "fraga": "Påverkar det ditt och andras välmående? Hur?" },
+      { "type": "text", "key": "val", "fraga": "Finns det val du inte har tänkt på?" },
+      { "type": "choice", "key": "femar", "fraga": "Hur stort är det här om fem år?", "alternativ": ["Det har jag glömt", "En liten fotnot", "Något jag minns", "Fortfarande stort"] }
+    ],
+    "avslut": { "text": "Några steg åt sidan ser staden annorlunda ut." }
+  },
+  {
+    "id": "iakttagare",
+    "namn": "Iakttagarens anteckningsbok",
+    "kort": "När världen känns för mycket. Kliv ut ur mixen och iaktta.",
+    "ikon": "notebook-pen",
+    "lektioner": ["C1", "C2", "C5"],
+    "steg": [
+      { "type": "info", "text": "Kliv ut ur mixen en stund. Du sitter på första raden med ett anteckningsblock, med förundran och medkänsla, utan att ha allt ditt känslomässiga i potten." },
+      { "type": "text", "key": "ser", "fraga": "Vad ser du?", "hjalp": "Beskriv människorna, nyheterna eller situationen som om du betraktade dem från första raden.", "stor": true },
+      { "type": "text", "key": "komiskt", "fraga": "Kan det rentav vara lite komiskt?" },
+      { "type": "text", "key": "individ", "fraga": "Vem kan du se som individ, inte som en del av en grupp?", "kort": true }
+    ],
+    "avslut": { "text": "Vi är alla likadana. Jag är inte bättre, bara en bit ifrån. Älska människor en och en." }
+  },
+  {
+    "id": "arlighet",
+    "namn": "Ärlighetsstunden",
+    "kort": "Skriv det ärligaste du kan. Ingen kommer att läsa det.",
+    "ikon": "feather",
+    "lektioner": ["B1", "B2"],
+    "steg": [
+      { "type": "text", "key": "arligt", "fraga": "Skriv det ärligaste du kan om dig själv just nu.", "hjalp": "Även det fula. Inga ursäkter, ingen förskönande ton. Ingen kommer att läsa det.", "stor": true },
+      { "type": "text", "key": "forsoker", "fraga": "Finns det något du säger att du ”försöker” med, men egentligen undviker?" },
+      { "type": "text", "key": "gora", "fraga": "Vad skulle det betyda att faktiskt göra det, eller ärligt släppa det?" }
+    ],
+    "avslut": { "text": "Don’t try. Gör, eller släpp det ärligt.", "av": "Fritt efter Bukowski" }
+  },
+  {
+    "id": "vemarjag",
+    "namn": "Vem är jag när ingen tittar?",
+    "kort": "Att vara sig själv, även när det gör någon besviken.",
+    "ikon": "trees",
+    "lektioner": ["V1", "V2", "V3", "S11"],
+    "steg": [
+      { "type": "text", "key": "forvantningar", "fraga": "Vems förväntningar lever du efter just nu?" },
+      { "type": "text", "key": "spelade", "fraga": "Vad skulle du göra om deras åsikt inte spelade någon roll?" },
+      { "type": "text", "key": "forlora", "fraga": "Vad är du rädd att förlora om du gör en annan besviken?" },
+      { "type": "text", "key": "verklig", "fraga": "Är det en verklig relation om den bara håller så länge du lever upp till deras bild av dig?" },
+      { "type": "text", "key": "steg", "fraga": "Ett litet steg mot att vara mer dig själv.", "kort": true }
+    ],
+    "avslut": { "text": "Trädet bär frukt genom att vara ett träd." }
+  },
+  {
+    "id": "riktning",
+    "namn": "Min riktning",
+    "kort": "Mening och kallelse. En långsam övning, gärna en gång i månaden.",
+    "ikon": "compass",
+    "effekt": "riktning",
+    "lektioner": ["J2", "J3", "B3", "B4"],
+    "steg": [
+      { "type": "info", "text": "Det här är en långsammare övning. Ta den tid du behöver. Svaren sparas under Jag → Min riktning, och du kan göra om den när du vill." },
+      { "type": "text", "key": "alskar", "fraga": "Vad älskar du så mycket att du är beredd att lida lite för det?", "stor": true },
+      { "type": "text", "key": "tjana", "fraga": "Hur vill du tjäna världen? Vad behöver andra som din talang kan ge?", "stor": true },
+      { "type": "text", "key": "tryggt", "fraga": "Vad gör du för att det är tryggt, fast du egentligen vill något annat?", "hjalp": "Man kan misslyckas med det man inte vill också.", "stor": true },
+      { "type": "text", "key": "dorrar", "fraga": "Vad skulle du göra om du litade på att dörrar öppnas?", "stor": true }
+    ],
+    "avslut": { "text": "Låt universum veta vad du vill, och släpp hur det ska gå till.", "av": "Fritt efter Jim Carrey" }
+  },
+  {
+    "id": "dygder",
+    "namn": "De fyra dygderna",
+    "kort": "Dagens kompass. Välj en att ha med dig idag.",
+    "ikon": "gem",
+    "effekt": "dygd",
+    "lektioner": ["S6"],
+    "steg": [
+      { "type": "choice", "key": "dygd", "fraga": "Vilken dygd vill du ha med dig idag?", "alternativ": [
+        { "v": "Visdom", "besk": "Att tänka klart om vad som är gott." },
+        { "v": "Rättvisa", "besk": "Att vara rättvis mot andra och dig själv, även när de gjort fel." },
+        { "v": "Mod", "besk": "Att handla trots rädsla, även i vardagen." },
+        { "v": "Måttfullhet", "besk": "Att stanna mitt emellan ytterligheter." }
+      ] },
+      { "type": "text", "key": "hur", "fraga": "Var i dagen kan den behövas?", "kort": true, "valfri": true }
+    ],
+    "avslut": { "text": "Ikväll frågar jag hur det gick. Ingen poäng, ingen räkning." }
+  }
+]

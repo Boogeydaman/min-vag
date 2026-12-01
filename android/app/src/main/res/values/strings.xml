@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Min väg</string>
+    <string name="title_activity_main">Min väg</string>
+    <string name="package_name">se.minvag.app</string>
+    <string name="custom_url_scheme">se.minvag.app</string>
+</resources>
