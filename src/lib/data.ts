@@ -14,6 +14,14 @@ export async function markOpened() {
 
 const crisisShown = new Set<string>();
 
+/** Visar stödnotisen (en gång per nyckel) om texten tyder på att du mår riktigt dåligt. */
+export function checkCrisis(text: string, key: string): boolean {
+  if (crisisShown.has(key) || !containsAny(text, TEXTS.krisord)) return false;
+  crisisShown.add(key);
+  setUI({ crisisNotice: true });
+  return true;
+}
+
 /** Sparar ett inlägg (skapar eller uppdaterar) och tittar efter ord som tyder på kris. */
 export async function saveEntry(e: Partial<Entry> & { type: Entry['type'] }): Promise<string> {
   const now = Date.now();
@@ -31,10 +39,7 @@ export async function saveEntry(e: Partial<Entry> & { type: Entry['type'] }): Pr
   } as Entry;
   await db.entries.put(entry);
   // Visa stödnotisen en gång per inlägg, inte vid varje automatisk sparning.
-  if (!crisisShown.has(id) && containsAny(entryText(entry), TEXTS.krisord)) {
-    crisisShown.add(id);
-    setUI({ crisisNotice: true });
-  }
+  checkCrisis(entryText(entry), id);
   return id;
 }
 

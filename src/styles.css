@@ -93,6 +93,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .row { display: flex; gap: 10px; align-items: center; }
 .row.wrap { flex-wrap: wrap; }
 .spacer { flex: 1; }
+.grow { flex: 1; min-width: 0; }
 .muted { color: var(--muted); }
 .small { font-size: 0.88rem; }
 .center { text-align: center; }
@@ -397,3 +398,23 @@ hr.soft { border: none; border-top: 1px solid var(--line); margin: 20px 0; }
   *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
   .breath-circle { transform: scale(0.8) !important; }
 }
+
+/* ---------- Omställningen ---------- */
+.pillar-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.pillar-row:last-child { border-bottom: none; }
+.pillar-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+.check-btn {
+  width: 40px; height: 40px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface);
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer; color: var(--muted);
+  transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease;
+}
+.check-btn.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.check-btn.miss.on { background: var(--clay); border-color: var(--clay); color: #fff; }
+.report-table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+.report-table th, .report-table td { padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--line); }
+.report-table th[scope='row'] { text-align: left; font-weight: 600; white-space: nowrap; padding-right: 10px; }
+.report-table thead th { color: var(--muted); font-weight: 600; }
+.day-dots { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 14px; }
+.day-dots span { width: 12px; height: 12px; border-radius: 3px; background: var(--surface-2); }
+.day-dots span.ok { background: var(--accent); }
+.day-dots span.miss { background: var(--clay); opacity: 0.7; }

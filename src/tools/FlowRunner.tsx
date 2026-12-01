@@ -54,9 +54,11 @@ export interface FlowProps {
   renderEnd: (a: Answers, entryId: string | undefined) => ReactNode;
   onFinish?: (a: Answers, entryId: string | undefined) => void | Promise<void>;
   onExit: () => void;
+  /** Egna steg (type: 'custom'), t.ex. pelarloggen i kvällsgenomgången. */
+  renderCustom?: (id: string, ctx: { next: () => void; prev: () => void }) => ReactNode;
 }
 
-export function FlowRunner({ name, steps, initial, entryType, toolId, tags, derive, renderEnd, onFinish, onExit }: FlowProps) {
+export function FlowRunner({ name, steps, initial, entryType, toolId, tags, derive, renderEnd, onFinish, onExit, renderCustom }: FlowProps) {
   const [answers, setAnswers] = useState<Answers>(initial ?? {});
   const [idx, setIdx] = useState(0);
   const [done, setDone] = useState(false);
@@ -145,6 +147,15 @@ export function FlowRunner({ name, steps, initial, entryType, toolId, tags, deri
   }
 
   if (!step) return null;
+
+  if (step.type === 'custom') {
+    return (
+      <div className="flow">
+        {top}
+        {renderCustom?.(step.id, { next, prev })}
+      </div>
+    );
+  }
 
   if (step.type === 'kontroll') {
     const from = String(answers[step.fran ?? 'stor'] ?? '');

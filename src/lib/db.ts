@@ -1,6 +1,7 @@
 import Dexie, { type Table } from 'dexie';
 import type { DayState, DirectionVersion, Entry, Lesson, ResetLog, SeenLog, Settings, Value } from './types';
 import { DEFAULT_SETTINGS } from './types';
+import type { DayLog, Program, WeekReport } from '../omstallning/model';
 
 export class MinVagDB extends Dexie {
   entries!: Table<Entry, string>;
@@ -12,6 +13,10 @@ export class MinVagDB extends Dexie {
   direction!: Table<DirectionVersion, string>;
   values!: Table<Value, string>;
   settings!: Table<Settings, string>;
+  programs!: Table<Program, string>;
+  programDays!: Table<DayLog, string>;
+  programReports!: Table<WeekReport, string>;
+  baseline!: Table<{ date: string; done: Record<string, boolean> }, string>;
 
   constructor() {
     super('min-vag');
@@ -26,12 +31,19 @@ export class MinVagDB extends Dexie {
       values: 'id, order',
       settings: 'id'
     });
+    // Omställningen
+    this.version(2).stores({
+      programs: 'id, createdAt',
+      programDays: 'id, programId, attemptId, date',
+      programReports: 'id, programId',
+      baseline: 'date'
+    });
   }
 }
 
 export const db = new MinVagDB();
 
-export const TABLES = ['entries', 'customLessons', 'favorites', 'days', 'seen', 'resets', 'direction', 'values', 'settings'] as const;
+export const TABLES = ['entries', 'customLessons', 'favorites', 'days', 'seen', 'resets', 'direction', 'values', 'settings', 'programs', 'programDays', 'programReports', 'baseline'] as const;
 
 export async function getSettings(): Promise<Settings> {
   const s = await db.settings.get('main');

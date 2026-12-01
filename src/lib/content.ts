@@ -12,7 +12,7 @@ export const THEMES = [
   'Vara sig själv', 'Perspektiv', 'Mening', 'Gränser', 'Relationer'
 ];
 
-export const SOURCES = ['Stoicismen', 'Taoismen', 'Jim Carrey', 'Charles Bukowski', 'George Carlin', 'Att vara sig själv'];
+export const SOURCES = ['Stoicismen', 'Taoismen', 'Jim Carrey', 'Charles Bukowski', 'George Carlin', 'Att vara sig själv', 'Omställningen'];
 
 export const MOODS: { v: 1 | 2 | 3 | 4 | 5; ord: string }[] = [
   { v: 1, ord: 'tung' },
@@ -30,7 +30,8 @@ export const ENTRY_TYPE_LABEL: Record<string, string> = {
   morgon: 'Morgon',
   kvall: 'Kväll',
   verktyg: 'Verktyg',
-  fritt: 'Fritt'
+  fritt: 'Fritt',
+  omstallning: 'Omställningen'
 };
 
 export function pick<T>(arr: T[]): T {

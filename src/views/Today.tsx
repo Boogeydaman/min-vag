@@ -12,6 +12,11 @@ import { FlowRunner, type Answers } from '../tools/FlowRunner';
 import { FavButton, LessonCore } from '../components/LessonCard';
 import { Breath } from '../components/Breath';
 import type { Entry, Lesson, Step } from '../lib/types';
+import { useProgram } from '../omstallning/shared';
+import { PillarChecklist, ProgramTop, useDayLog } from '../omstallning/Daily';
+import { BaselineChecklist, LetterCard } from '../omstallning/Progress';
+import { setPillar } from '../omstallning/data';
+import { analysisDone, pillarsForWeek, position, type Program } from '../omstallning/model';
 
 const QUICK: { text: string; tool: string }[] = [
   { text: 'Jag oroar mig', tool: 'oro' },
@@ -57,6 +62,7 @@ export function Today() {
       </header>
 
       <div className="stack">
+        <ProgramArea />
         {showMorningFull && (
           <section className="card" aria-labelledby="morgon-h">
             <div className="row muted small" style={{ marginBottom: 8 }}><Sunrise size={18} /> Morgon</div>
@@ -127,6 +133,17 @@ export function Today() {
         )}
       </div>
     </div>
+  );
+}
+
+function ProgramArea() {
+  const p = useProgram();
+  if (!p) return null;
+  return (
+    <>
+      <LetterCard p={p} />
+      {p.status === 'klar' && p.finalSeen ? <BaselineChecklist p={p} /> : <ProgramTop p={p} />}
+    </>
   );
 }
 
@@ -233,8 +250,11 @@ export function MorningFlow({ val }: { val?: string }) {
 
 export function EveningFlow() {
   const day = useLiveQuery(() => db.days.get(dateKey()), [], null);
-  if (day === null) return null; // laddar
+  const program = useProgram();
+  if (day === null || program === null) return null; // laddar
+  const pos = program && program.status === 'aktiv' ? position(program, dateKey()) : undefined;
   const steps: Step[] = [
+    ...(program && pos ? [{ type: 'custom' as const, id: 'pelare' }] : []),
     { type: 'text', key: 'bra', fraga: 'Vad gick bra idag?' },
     { type: 'text', key: 'val', fraga: 'När valde du rädsla idag, och när valde du kärlek?' },
     { type: 'text', key: 'tvinga', fraga: 'Var tvingade du något som inte behövde tvingas?' },
@@ -261,12 +281,44 @@ export function EveningFlow() {
       entryType="kvall"
       derive={(a) => ({ mood: typeof a.humor === 'number' ? (a.humor as Entry['mood']) : undefined, title: 'Kväll' })}
       onExit={() => back('/idag')}
-      renderEnd={(a) => <EveningEnd a={a} />}
+      renderCustom={(id, ctx) => (id === 'pelare' && program && pos ? <EveningPillars p={program} next={ctx.next} prev={ctx.prev} /> : null)}
+      onFinish={async () => {
+        if (!program || !pos) return;
+        // Dagboks-pelaren: gjord om både morgon och kväll finns idag.
+        const morning = await db.entries.where('date').equals(dateKey()).filter((e) => e.type === 'morgon').count();
+        await setPillar(program, pos, 'dagbok', morning > 0 ? 'ja' : 'nej');
+      }}
+      renderEnd={(a) => <EveningEnd a={a} programMissedJournal={!!program && !!pos} />}
     />
   );
 }
 
-function EveningEnd({ a }: { a: Answers }) {
+/** Pelarloggen som första steg i kvällsgenomgången. */
+function EveningPillars({ p, next, prev }: { p: Program; next: () => void; prev: () => void }) {
+  const pos = position(p, dateKey())!;
+  const log = useDayLog(p, pos);
+  const pillars = pillarsForWeek(pos.week, p).filter((x) => x.id !== 'dagbok');
+  const missing = pillars.filter((x) => !log?.pillars[x.id]?.s || (log.pillars[x.id].s === 'nej' && !analysisDone(log.analyses[x.id])));
+  return (
+    <>
+      <div className="flow-body" style={{ justifyContent: 'flex-start' }}>
+        <h2 className="flow-q" tabIndex={-1}>Ärligt nu.</h2>
+        <p className="flow-help">Logga dagens grundpelare. Dagboken räknas när kvällen är klar.</p>
+        <PillarChecklist p={p} pos={pos} log={log} onlyEvening />
+      </div>
+      <div className="flow-actions">
+        <button className="btn secondary" onClick={prev}>Avbryt</button>
+        <button className="btn" disabled={missing.length > 0} onClick={next}>
+          {missing.length ? `${missing.length} kvar` : 'Vidare till kvällen'}
+        </button>
+      </div>
+    </>
+  );
+}
+
+function EveningEnd({ a, programMissedJournal }: { a: Answers; programMissedJournal?: boolean }) {
+  const today = dateKey();
+  const morningDone = useLiveQuery(() => db.entries.where('date').equals(today).filter((e) => e.type === 'morgon').count(), [today]);
   const [line] = useState(() => pick(TEXTS.kvallsslut));
   const [relax, setRelax] = useState(false);
   const [sleepLesson, setSleepLesson] = useState<Lesson | undefined>();
@@ -279,6 +331,11 @@ function EveningEnd({ a }: { a: Answers }) {
   return (
     <div className="stack">
       <p className="flow-q">{line}</p>
+      {programMissedJournal && morningDone === 0 && (
+        <div className="card clay">
+          <p style={{ margin: 0 }}>Morgondagboken saknades idag, så dagboks-pelaren är missad. Gör haverianalysen på Idag.</p>
+        </div>
+      )}
       {sleepy && sleepLesson && (
         <div className="card soft">
           <div className="muted small">Om sömnen</div>

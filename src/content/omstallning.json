@@ -1,0 +1,618 @@
+{
+  "pelare": [
+    {
+      "id": "vakna",
+      "namn": "Fast väckning",
+      "krav": "Upp på din bestämda tid, ±15 min. Även helger.",
+      "fran": 1,
+      "best": "väckningen"
+    },
+    {
+      "id": "skarm",
+      "namn": "Telefonfri start och slut",
+      "krav": "Ingen skärm första timmen efter att du vaknat och sista timmen före sängtid.",
+      "fran": 1,
+      "best": "den telefonfria starten och slutet"
+    },
+    {
+      "id": "sociala",
+      "namn": "Inga sociala medier, inga nyheter",
+      "krav": "Inte alls.",
+      "fran": 1,
+      "best": "pausen från sociala medier och nyheter"
+    },
+    {
+      "id": "alkohol",
+      "namn": "Ingen alkohol",
+      "krav": "Inte en droppe.",
+      "fran": 1,
+      "best": "alkoholfriheten"
+    },
+    {
+      "id": "meditation",
+      "namn": "Meditation",
+      "krav": "{min} minuter, med appens timer.",
+      "fran": 1,
+      "minuter": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        30,
+        30,
+        30
+      ],
+      "steg": 5,
+      "best": "meditationen"
+    },
+    {
+      "id": "rorelse",
+      "namn": "Rörelse",
+      "krav": "Minst {min} minuter, puls eller svett.",
+      "fran": 1,
+      "minuter": [
+        30,
+        30,
+        30,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "steg": 15,
+      "best": "rörelsen"
+    },
+    {
+      "id": "ute",
+      "namn": "Utomhus",
+      "krav": "Minst {min} minuter i dagsljus.",
+      "fran": 1,
+      "minuter": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "steg": 10,
+      "best": "tiden utomhus"
+    },
+    {
+      "id": "dagbok",
+      "namn": "Dagbok",
+      "krav": "Morgon och kväll i appen.",
+      "fran": 1,
+      "best": "dagboken"
+    },
+    {
+      "id": "obehag",
+      "namn": "Frivilligt obehag",
+      "krav": "{obehag}",
+      "fran": 2,
+      "best": "obehaget"
+    },
+    {
+      "id": "tystnad",
+      "namn": "Tystnad",
+      "krav": "{min} minuter utan ljud, skärm, prat eller input.",
+      "fran": 3,
+      "minuter": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "steg": 15,
+      "best": "tystnaden"
+    },
+    {
+      "id": "kop",
+      "namn": "Inga onödiga köp",
+      "krav": "Bara mat, hygien och det som verkligen krävs.",
+      "fran": 5,
+      "best": "köpstoppet"
+    },
+    {
+      "id": "kontakt",
+      "namn": "En verklig kontakt",
+      "krav": "Ett riktigt samtal, öga mot öga eller telefon. Inte sms.",
+      "fran": 6,
+      "best": "den verkliga kontakten"
+    },
+    {
+      "id": "riktning",
+      "namn": "Riktningen",
+      "krav": "{min} minuter på det som är din riktning.",
+      "fran": 7,
+      "minuter": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "steg": 15,
+      "best": "riktningstimmen"
+    }
+  ],
+  "obehagAlternativ": [
+    "Kall dusch i slutet av duschen (börja 30 s, öka)",
+    "Inget socker",
+    "Ingen musik i lurarna",
+    "Ta trapporna, alltid",
+    "Stå upp en timme i stället för att sitta"
+  ],
+  "miljo": [
+    {
+      "id": "sociala",
+      "text": "Ta bort sociala medier-appar från telefonen.",
+      "borttaget": "Sociala medier-apparna"
+    },
+    {
+      "id": "notiser",
+      "text": "Stäng av alla notiser utom samtal och meddelanden från nära.",
+      "borttaget": "Notiserna"
+    },
+    {
+      "id": "vackarklocka",
+      "text": "Skaffa en vanlig väckarklocka. Telefonen laddas utanför sovrummet.",
+      "borttaget": "Telefonen i sovrummet"
+    },
+    {
+      "id": "alkohol",
+      "text": "Ta bort alkohol ur hemmet.",
+      "borttaget": "Alkoholen hemma"
+    },
+    {
+      "id": "skrapmat",
+      "text": "Rensa bort skräpmat och godis ur hemmet.",
+      "borttaget": "Skräpmat och godis hemma"
+    },
+    {
+      "id": "tider",
+      "text": "Bestäm fast väcknings- och sängtid."
+    },
+    {
+      "id": "plats",
+      "text": "Bestäm var och när du mediterar och rör på dig varje dag."
+    },
+    {
+      "id": "beratta",
+      "text": "Berätta för de närmaste vad du gör."
+    }
+  ],
+  "matning": [
+    {
+      "id": "lugn",
+      "namn": "Lugn"
+    },
+    {
+      "id": "energi",
+      "namn": "Energi"
+    },
+    {
+      "id": "somn",
+      "namn": "Sömn"
+    },
+    {
+      "id": "narvaro",
+      "namn": "Närvaro"
+    },
+    {
+      "id": "relationer",
+      "namn": "Relationer"
+    },
+    {
+      "id": "mening",
+      "namn": "Mening"
+    },
+    {
+      "id": "skarmberoende",
+      "namn": "Skärmberoende",
+      "omvand": true,
+      "hjalp": "1 = inget beroende, 10 = helt fast"
+    },
+    {
+      "id": "sjalvrespekt",
+      "namn": "Självrespekt"
+    }
+  ],
+  "dagRader": [
+    "Inga undantag idag.",
+    "Ett steg i taget. Alla steg.",
+    "Det här är jobbigt. Det är meningen.",
+    "Gör det du lovade.",
+    "Ingen förhandling idag.",
+    "Du vet vad som ska göras.",
+    "Gå hela vägen."
+  ],
+  "veckor": [
+    {
+      "n": 1,
+      "namn": "Brytningen",
+      "tema": "Bryt autopiloten med en gång. Allt som drar dig bort försvinner nu.",
+      "utmaning": "Skriv en lista över allt du gör på autopilot, minst 20 saker. Stryk minst fem och byt ut dem mot något medvetet.",
+      "dagar": [
+        {
+          "titel": "Första dagen",
+          "uppgift": "Följ alla pelare. Skriv ner varje gång du får ett sug efter telefonen.",
+          "fraga": "Hur många gånger blev det?"
+        },
+        {
+          "titel": "Abstinensen",
+          "uppgift": "Lägg märke till rastlösheten utan att göra något åt den. Sitt med den i fem minuter extra.",
+          "fraga": "Hur känns det att inte fly?"
+        },
+        {
+          "titel": "Tidsrevision",
+          "uppgift": "Skriv vad du gjorde varje timme igår.",
+          "fraga": "Hur mycket av tiden var medveten?"
+        },
+        {
+          "titel": "Kontrollcirkeln",
+          "uppgift": "Gör Kontrollcirkeln om ditt liv i stort.",
+          "fraga": "Vad tänker du sluta lägga energi på från och med nu?",
+          "verktyg": "kontroll"
+        },
+        {
+          "titel": "Ärlighetsstunden",
+          "uppgift": "Gör Ärlighetsstunden. Skriv det du aldrig sagt högt om hur du lever.",
+          "fraga": "Vad var svårast att skriva?",
+          "verktyg": "arlighet"
+        },
+        {
+          "titel": "Tomhet",
+          "uppgift": "Sitt 30 minuter utan att göra något alls.",
+          "fraga": "Vad kom upp i tomheten?"
+        },
+        {
+          "titel": "Första veckan",
+          "uppgift": "Läs ditt varför. Gör veckorapporten.",
+          "fraga": "Vad har redan förändrats?",
+          "extra": "rapport"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "namn": "Kroppen",
+      "tema": "Kroppen bär sinnet. Sömn, rörelse, mat och obehag.",
+      "utmaning": "Gå eller vandra minst 15 kilometer på en dag, utan lurar.",
+      "dagar": [
+        {
+          "titel": "Frivilligt obehag",
+          "uppgift": "Första kalla duschen (eller ditt alternativ).",
+          "fraga": "Vad sa huvudet innan, och vad hände sedan?"
+        },
+        {
+          "titel": "Sömnen",
+          "uppgift": "I säng på bestämd tid. Inget efter kl. 21 som stressar.",
+          "fraga": "Hur sov du?"
+        },
+        {
+          "titel": "Maten",
+          "uppgift": "Ät bara riktig mat idag: inget processat, inget socker.",
+          "fraga": "Vad märkte du?"
+        },
+        {
+          "titel": "Gå till gränsen",
+          "uppgift": "Gör ett pass som är tyngre än du brukar, inom det som är säkert för dig.",
+          "fraga": "Var gick din gräns, och var trodde du att den gick?"
+        },
+        {
+          "titel": "Kroppsskanning",
+          "uppgift": "Gör en lång kroppsskanning. Ligg ner, gå långsamt från fötterna till hjässan och stanna vid varje del.",
+          "fraga": "Var i kroppen har du burit spänning länge?",
+          "extra": "timer"
+        },
+        {
+          "titel": "Seneca",
+          "uppgift": "Seneca övade på att leva enkelt för att inte vara rädd för att förlora. Ät enkelt hela dagen: gröt, bröd, vatten, grönsaker.",
+          "fraga": "Vad behöver du egentligen?"
+        },
+        {
+          "titel": "Rapport",
+          "uppgift": "Veckorapport och läs ditt varför.",
+          "fraga": "Hur mår kroppen jämfört med dag 1?",
+          "extra": "rapport"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "namn": "Tystnaden",
+      "tema": "Utan brus hör du dig själv.",
+      "utmaning": "24 timmar helt offline. Ingen telefon, dator eller tv. Säg till dina närmaste i förväg.",
+      "dagar": [
+        {
+          "titel": "Första tysta timmen",
+          "uppgift": "Gör din tysta timme utomhus.",
+          "fraga": "Vad hörde du?"
+        },
+        {
+          "titel": "Tankarna",
+          "uppgift": "Skriv ner varje tanke under tio minuter.",
+          "fraga": "Vilka tankar återkommer?"
+        },
+        {
+          "titel": "Oro-sorteraren",
+          "uppgift": "Sortera all oro du har just nu.",
+          "fraga": "Hur mycket hör till nuet?",
+          "verktyg": "oro"
+        },
+        {
+          "titel": "Utan musik",
+          "uppgift": "Ingen musik, inga poddar idag.",
+          "fraga": "Vad fyllde tystnaden med?"
+        },
+        {
+          "titel": "Fågelperspektivet",
+          "uppgift": "Gör Fågelperspektivet om det största problemet i ditt liv.",
+          "fraga": "Hur stort är det om fem år?",
+          "verktyg": "fagel"
+        },
+        {
+          "titel": "Lyssna",
+          "uppgift": "I varje samtal idag: tala mindre än hälften av tiden.",
+          "fraga": "Vad lärde du dig om andra?"
+        },
+        {
+          "titel": "Rapport",
+          "uppgift": "Veckorapport.",
+          "fraga": "Vad hörde du när det blev tyst?",
+          "extra": "rapport"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "namn": "Rädslan",
+      "tema": "Gör det du har undvikit. Kärlek eller rädsla, varje gång.",
+      "utmaning": "Ha det svåra samtalet du har skjutit upp längst (med en partner, förälder, chef eller vän).",
+      "dagar": [
+        {
+          "titel": "Rädslolistan",
+          "uppgift": "Skriv tio saker du undviker av rädsla.",
+          "fraga": "Vilken är störst?"
+        },
+        {
+          "titel": "Den minsta",
+          "uppgift": "Gör den minsta saken på listan idag.",
+          "fraga": "Hur farligt var det egentligen?"
+        },
+        {
+          "titel": "Rädslan som bränsle",
+          "uppgift": "Gör övningen om den största rädslan på listan.",
+          "fraga": "Vad är första steget?",
+          "verktyg": "radsla"
+        },
+        {
+          "titel": "Avslag",
+          "uppgift": "Be om något du sannolikt får nej på.",
+          "fraga": "Hur var det att få nej, eller ja?"
+        },
+        {
+          "titel": "Sluta försöka",
+          "uppgift": "Bukowski: ”försöka” är ofta att undvika. Välj en sak du ”försöker” med. Gör den på riktigt idag eller släpp den för gott.",
+          "fraga": "Vad valde du?"
+        },
+        {
+          "titel": "Bli sedd",
+          "uppgift": "Säg vad du verkligen tycker i en situation där du brukar hålla tyst.",
+          "fraga": "Vad hände?"
+        },
+        {
+          "titel": "Halvvägs",
+          "uppgift": "Gör mätningen igen. Veckorapport.",
+          "fraga": "Vad har förändrats sedan Dag 0?",
+          "extra": "rapport",
+          "matning": "v4"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "namn": "Enkelheten",
+      "tema": "Ta bort allt som inte behövs.",
+      "utmaning": "Rensa hela ditt hem. Allt du inte använt på ett år ska bort: ge bort, sälj eller släng.",
+      "dagar": [
+        {
+          "titel": "Kalendern",
+          "uppgift": "Stryk alla åtaganden du inte vill ha. Säg nej skriftligt idag.",
+          "fraga": "Vad strök du?",
+          "extra": "borttaget"
+        },
+        {
+          "titel": "Telefonen",
+          "uppgift": "Ta bort alla appar utom de du verkligen behöver.",
+          "fraga": "Hur många försvann?",
+          "extra": "borttaget"
+        },
+        {
+          "titel": "Prenumerationer",
+          "uppgift": "Säg upp allt du inte behöver.",
+          "fraga": "Hur mycket sparar du?",
+          "extra": "borttaget"
+        },
+        {
+          "titel": "Garderoben",
+          "uppgift": "Behåll bara det du använder och tycker om.",
+          "fraga": "Hur mycket försvann?",
+          "extra": "borttaget"
+        },
+        {
+          "titel": "Information",
+          "uppgift": "Avsluta nyhetsbrev och sluta följa allt som inte ger något.",
+          "fraga": "Vad är kvar?",
+          "extra": "borttaget"
+        },
+        {
+          "titel": "Det räcker",
+          "uppgift": "Skriv allt du har som räcker.",
+          "fraga": "Vad har du jagat i onödan?"
+        },
+        {
+          "titel": "Rapport",
+          "uppgift": "Veckorapport.",
+          "fraga": "Hur känns ett enklare liv?",
+          "extra": "rapport"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "namn": "Människorna",
+      "tema": "Reparera, fördjupa och släpp.",
+      "utmaning": "Gör upp med någon. Be om förlåtelse där du har gjort fel, eller förlåt någon i ett samtal eller brev.",
+      "dagar": [
+        {
+          "titel": "Kartan",
+          "uppgift": "Skriv alla människor i ditt liv. Markera vilka som ger energi och vilka som tar.",
+          "fraga": "Vad ser du?"
+        },
+        {
+          "titel": "Tacka",
+          "uppgift": "Ring någon och säg vad hen betyder för dig.",
+          "fraga": "Hur reagerade hen?"
+        },
+        {
+          "titel": "Gränsen",
+          "uppgift": "Sätt en tydlig gräns mot någon som tar mer än den ger.",
+          "fraga": "Hur gick det?"
+        },
+        {
+          "titel": "Utan manus",
+          "uppgift": "Möt någon nära utan förväntningar på hur hen ska vara.",
+          "fraga": "Vad såg du?"
+        },
+        {
+          "titel": "Hjälp någon",
+          "uppgift": "Gör något konkret för någon utan att berätta det.",
+          "fraga": "Hur kändes det?"
+        },
+        {
+          "titel": "Vara sig själv",
+          "uppgift": "Gör ”Vem är jag när ingen tittar?”. Gör en sak idag som du skulle göra om ingen dömde dig.",
+          "fraga": "Vad gjorde du?",
+          "verktyg": "vemarjag"
+        },
+        {
+          "titel": "Rapport",
+          "uppgift": "Veckorapport.",
+          "fraga": "Vilka människor vill du ha mer av?",
+          "extra": "rapport"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "namn": "Riktningen",
+      "tema": "Bestäm vart livet ska och ta första steget på riktigt.",
+      "utmaning": "Ta ett konkret, svårt steg mot din riktning som inte går att ångra lätt: anmäl dig, ansök, säg upp, boka, berätta offentligt.",
+      "dagar": [
+        {
+          "titel": "Min riktning",
+          "uppgift": "Gör övningen Min riktning ordentligt, minst en timme.",
+          "fraga": "Vad vet du nu som du inte visste för åtta veckor sedan?",
+          "verktyg": "riktning"
+        },
+        {
+          "titel": "Det trygga valet",
+          "uppgift": "Carrey: man kan misslyckas med det man inte vill också. Skriv vad du gör för att det känns tryggt.",
+          "fraga": "Vad skulle du göra om du inte var rädd?"
+        },
+        {
+          "titel": "Livets veckor",
+          "uppgift": "Titta på rutnätet med livets veckor.",
+          "fraga": "Hur vill du använda de som är kvar?",
+          "extra": "livsveckor"
+        },
+        {
+          "titel": "Planen",
+          "uppgift": "Skriv en plan för de kommande tolv månaderna mot din riktning, med tre konkreta mål.",
+          "fraga": "Vad är första steget imorgon?"
+        },
+        {
+          "titel": "Värderingar",
+          "uppgift": "Skriv dina tre viktigaste värderingar och en regel för varje.",
+          "fraga": "Levde du efter dem idag?",
+          "extra": "varderingar"
+        },
+        {
+          "titel": "Säg det högt",
+          "uppgift": "Berätta för minst två människor vad din riktning är.",
+          "fraga": "Hur kändes det att säga det?"
+        },
+        {
+          "titel": "Rapport",
+          "uppgift": "Veckorapport.",
+          "fraga": "Vart är du på väg?",
+          "extra": "rapport"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "namn": "Den nya människan",
+      "tema": "Visa att det håller. Det här är inte slutet.",
+      "utmaning": "En 48 timmar lång reträtt hemma eller i naturen: offline, i tystnad så mycket som möjligt, med meditation, promenader, enkel mat och skrivande.",
+      "dagar": [
+        {
+          "titel": "Utan appen",
+          "uppgift": "Gör alla pelare idag utan att öppna appen förrän på kvällen.",
+          "fraga": "Klarade du det?"
+        },
+        {
+          "titel": "Reset",
+          "uppgift": "Tryck på reset varje gång du märker att du glider tillbaka.",
+          "fraga": "Hur många gånger?",
+          "extra": "reset"
+        },
+        {
+          "titel": "Brev från den gamla",
+          "uppgift": "Skriv ett brev från den du var på Dag 0 till den du är nu.",
+          "fraga": "Vad skulle hen säga?",
+          "extra": "varfor"
+        },
+        {
+          "titel": "Det du tagit bort",
+          "uppgift": "Läs listan över allt du har tagit bort.",
+          "fraga": "Vad vill du aldrig ta tillbaka?",
+          "extra": "borttaget"
+        },
+        {
+          "titel": "De permanenta pelarna",
+          "uppgift": "Välj vilka pelare som blir permanenta.",
+          "fraga": "Varför just de?",
+          "extra": "permanenta"
+        },
+        {
+          "titel": "Brev till framtiden",
+          "uppgift": "Skriv ett brev som öppnas om sex månader.",
+          "fraga": "Vad vill du påminna dig om?",
+          "extra": "brev"
+        },
+        {
+          "titel": "Slutmätning",
+          "uppgift": "Gör mätningen och jämför med Dag 0 och vecka 4. Läs ditt varför.",
+          "fraga": "Vem är du nu?",
+          "extra": "rapport",
+          "matning": "v8"
+        }
+      ]
+    }
+  ],
+  "avslutning": "56 dagar. Du gick hela vägen. Nu är det här inte ett program längre. Det är ditt liv."
+}

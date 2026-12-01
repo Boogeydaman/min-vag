@@ -1,6 +1,6 @@
 export type Mood = 1 | 2 | 3 | 4 | 5;
 export type Choice = 'karlek' | 'radsla';
-export type EntryType = 'morgon' | 'kvall' | 'verktyg' | 'fritt';
+export type EntryType = 'morgon' | 'kvall' | 'verktyg' | 'fritt' | 'omstallning';
 
 export interface Answer {
   key: string;
@@ -89,6 +89,7 @@ export interface Settings {
   eveningTime: string;
   pinHash?: string;
   pinSalt?: string;
+  birthDate?: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -164,7 +165,12 @@ export interface MoodStep extends StepBase {
   fraga: string;
 }
 
-export type Step = TextStep | ScaleStep | ChoiceStep | InfoStep | BreathStep | ControlStep | ZoomStep | MoodStep;
+export interface CustomStep extends StepBase {
+  type: 'custom';
+  id: string;
+}
+
+export type Step = CustomStep | TextStep | ScaleStep | ChoiceStep | InfoStep | BreathStep | ControlStep | ZoomStep | MoodStep;
 
 export interface ToolDef {
   id: string;

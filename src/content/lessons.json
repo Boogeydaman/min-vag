@@ -2,43 +2,61 @@
   {
     "id": "S1",
     "titel": "Kontrollens tudelning",
-    "teman": ["Kontroll"],
+    "teman": [
+      "Kontroll"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "kontroll",
     "karna": "Vädret, trafiken och vad andra tycker om dig ligger utanför din makt. Hur du handlar, vilka du omger dig med och hur du tolkar det som händer ligger inom den. Det du kan påverka är en anledning att agera, det du inte kan påverka är något att acceptera.",
     "forklaring": "Epiktetos började sin handbok med just den här uppdelningen, och Marcus Aurelius återvände till den i sina dagböcker. Det mesta av vår oro kommer av att vi blandar ihop de två högarna: vi försöker styra sådant vi inte kan styra, och lämnar det vi faktiskt kan göra ogjort. När uppdelningen blir tydlig frigörs energi. Det som är ditt får din uppmärksamhet, resten får din acceptans.",
     "praktik": "När något stör dig, fråga: ”Vad av detta kan jag faktiskt påverka?” Gör en sak av det. Släpp resten medvetet, gärna med orden ”det här är inte mitt att bära”.",
     "fraga": "Vad lägger du energi på idag som inte är ditt att bära?",
-    "citat": { "text": "Du har makt över ditt sinne, inte över yttre händelser. Inse detta, så finner du styrka.", "av": "Marcus Aurelius, fritt" }
+    "citat": {
+      "text": "Du har makt över ditt sinne, inte över yttre händelser. Inse detta, så finner du styrka.",
+      "av": "Marcus Aurelius, fritt"
+    }
   },
   {
     "id": "S2",
     "titel": "Det är inte händelsen, utan tolkningen",
-    "teman": ["Perspektiv"],
+    "teman": [
+      "Perspektiv"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "tolkning",
     "karna": "Vi sätter etiketter på allt: tråkigt, hemskt, förstört. Det är sällan händelsen själv som gör ont, utan sättet vi tänker om den. Epiktetos menade att vi lider av vår inställning till det som händer, inte av händelserna.",
     "forklaring": "Mellan det som händer och det du känner ligger en tolkning, ofta så snabb att du inte märker den. Stoikerna kallade förmågan att granska den för att träna sin perception. Det handlar inte om att låtsas att allt är bra, utan om att skilja på vad som faktiskt hände och vad du har lagt till. Överdrifter och dramatiska metaforer är vanliga tillägg.",
     "praktik": "Byt överdrift mot nyktert faktum. ”Hen krossade mitt hjärta” blir ”hen känner inte längre som förut”. ”Hela dagen är förstörd” blir ”förmiddagen blev inte som jag ville”.",
     "fraga": "Vilken etikett har du satt på idag, och stämmer den?",
-    "citat": { "text": "Välj att inte ta skada, så känner du ingen skada.", "av": "Marcus Aurelius, fritt" }
+    "citat": {
+      "text": "Välj att inte ta skada, så känner du ingen skada.",
+      "av": "Marcus Aurelius, fritt"
+    }
   },
   {
     "id": "S3",
     "titel": "Det som står i vägen blir vägen",
-    "teman": ["Mod", "Perspektiv"],
+    "teman": [
+      "Mod",
+      "Perspektiv"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "hindret",
     "karna": "Varje hinder är också ett tillfälle att träna något: tålamod, mod, att lära ut, att hantera stress. En långsam kollega blir en chans att bli en bättre lärare.",
     "forklaring": "Marcus Aurelius skrev att sinnet kan vända varje hinder till något som tjänar handlingen. Hindret försvinner inte, men det får en annan roll. I stället för att vara det som stoppar dig blir det det som formar dig. Det är inte positivt tänkande, utan en fråga om vad du kan göra med det som faktiskt finns framför dig.",
     "praktik": "Skriv upp hindret. Fråga sedan vilken förmåga det kan träna. Välj ett litet steg där du övar just den förmågan.",
     "fraga": "Vad tränar det här hindret dig i?",
-    "citat": { "text": "Det som hindrar handlingen driver handlingen framåt. Det som står i vägen blir vägen.", "av": "Marcus Aurelius, fritt" }
+    "citat": {
+      "text": "Det som hindrar handlingen driver handlingen framåt. Det som står i vägen blir vägen.",
+      "av": "Marcus Aurelius, fritt"
+    }
   },
   {
     "id": "S4",
     "titel": "Styr om känslan, tryck inte undan den",
-    "teman": ["Känslor"],
+    "teman": [
+      "Känslor"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "ilska",
     "karna": "Att behärska känslor betyder inte att förneka dem. Ilskan finns kvar hur djupt du än trycker ner den. Fråga i stället vad du kan göra med den som faktiskt hjälper.",
@@ -49,7 +67,9 @@
   {
     "id": "S5",
     "titel": "Amor fati – kärlek till ödet",
-    "teman": ["Släppa taget"],
+    "teman": [
+      "Släppa taget"
+    ],
     "kalla": "Stoicismen",
     "karna": "Du kan inte välja dina omständigheter, men du kan välja att älska ditt liv ändå. Mät framgång i det du lägger in, inte i yttre utfall.",
     "forklaring": "Fick du inte jobbet? Om det berodde på dig kan du utvecklas. Om det berodde på sådant utanför din kontroll fanns möjligheten kanske aldrig på riktigt. Amor fati betyder inte att allt som händer är bra, utan att du slutar slåss mot det som redan har hänt och i stället tar det som material för nästa steg.",
@@ -59,20 +79,30 @@
   {
     "id": "S6",
     "titel": "De fyra dygderna",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "dygder",
     "karna": "Visdom, rättvisa, mod och måttfullhet. Den som handlar efter dygderna blir lugnare, för hen vet vad som är viktigt även när yttre saker skakar.",
     "forklaring": "Visdom: att tänka klart om vad som är gott. Rättvisa: att vara rättvis mot andra och sig själv, även när de gjort fel. Mod: att handla trots rädsla, även i vardagen. Måttfullhet: att stanna mitt emellan ytterligheter, självbehärskning. För stoikerna var dygderna det enda som verkligen var gott, eftersom ingen kan ta dem ifrån dig.",
     "praktik": "Välj en dygd på morgonen och ha den med dig som kompass. Fråga dig på kvällen hur det gick, utan att räkna poäng.",
     "fraga": "Vilken av de fyra behöver du mest idag?",
-    "citat": { "text": "Gräv djupt inom dig. Där finns en källa av godhet som alltid är redo att flöda, om du fortsätter gräva.", "av": "Marcus Aurelius, fritt" },
-    "extraCitat": { "text": "Ibland är till och med att leva en modig handling.", "av": "Seneca, fritt" }
+    "citat": {
+      "text": "Gräv djupt inom dig. Där finns en källa av godhet som alltid är redo att flöda, om du fortsätter gräva.",
+      "av": "Marcus Aurelius, fritt"
+    },
+    "extraCitat": {
+      "text": "Ibland är till och med att leva en modig handling.",
+      "av": "Seneca, fritt"
+    }
   },
   {
     "id": "S7",
     "titel": "Fågelperspektivet",
-    "teman": ["Perspektiv"],
+    "teman": [
+      "Perspektiv"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "fagel",
     "karna": "Mitt i en folkmassa verkar hela staden full, men några steg åt sidan visar något annat. Ta ett steg tillbaka och se helheten: dina problem är små i det stora, och det finns ofta fler vägar än du ser.",
@@ -83,19 +113,26 @@
   {
     "id": "S8",
     "titel": "Framtiden finns bara i tanken",
-    "teman": ["Nuet"],
+    "teman": [
+      "Nuet"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "oro",
     "karna": "Vi lider mer i fantasin än i verkligheten, skrev Seneca. Framtidens elände händer just nu, som oro. Om du klarar nuet klarar du det som kommer.",
     "forklaring": "Oro känns som att förbereda sig, men oftast är det att uppleva samma sak många gånger innan den ens har hänt, och ibland utan att den någonsin händer. Det du har att arbeta med är alltid nuet. Förbered det som går att förbereda, och lita sedan på att du möter resten med samma förstånd som du har idag.",
     "praktik": "När oron kommer, säg: ”Det här händer i min tanke, inte i mitt rum.” Fråga sedan vad som behöver göras just nu.",
     "fraga": "Vad oroar du dig för som inte har hänt?",
-    "citat": { "text": "Låt aldrig framtiden oroa dig. Du möter den, om du måste, med samma förnuft som i dag skyddar dig mot nuet.", "av": "Marcus Aurelius, fritt" }
+    "citat": {
+      "text": "Låt aldrig framtiden oroa dig. Du möter den, om du måste, med samma förnuft som i dag skyddar dig mot nuet.",
+      "av": "Marcus Aurelius, fritt"
+    }
   },
   {
     "id": "S9",
     "titel": "Dåtiden går inte att ändra",
-    "teman": ["Nuet"],
+    "teman": [
+      "Nuet"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "oro",
     "karna": "Det som är gjort är gjort. ”Om jag bara hade …” är en önskan om det omöjliga. Du kan inte styra det som hänt, men hur du förhåller dig till det.",
@@ -106,18 +143,25 @@
   {
     "id": "S10",
     "titel": "Nuet är allt vi har",
-    "teman": ["Nuet"],
+    "teman": [
+      "Nuet"
+    ],
     "kalla": "Stoicismen",
     "karna": "Vi lever bara i detta flyktiga ögonblick. Att slåss mot det som är, som att sparka och skrika mot det oundvikliga, gör bara ont. Att klamra sig fast vid det som är bra gör också ödet till din herre.",
     "forklaring": "Stoikerna jämförde människan med en hund bunden vid en vagn: den kan springa med eller släpas med. Nuet är vagnen. Men poängen gäller också det goda: tacksamhet är bra, att klamra sig fast är något annat. Den som inte klarar att förlora något har gett det makt över sig.",
     "praktik": "Lägg märke till en sak du har just nu som du skulle sakna. Tacka för den. Släpp sedan greppet om den, lite.",
     "fraga": "Vad har du just nu som du tar för givet?",
-    "citat": { "text": "Se på det du har och tänk på hur mycket du skulle sakna det. Men var försiktig, så att du inte värderar det så högt att det skulle krossa dig att förlora det.", "av": "Marcus Aurelius, fritt" }
+    "citat": {
+      "text": "Se på det du har och tänk på hur mycket du skulle sakna det. Men var försiktig, så att du inte värderar det så högt att det skulle krossa dig att förlora det.",
+      "av": "Marcus Aurelius, fritt"
+    }
   },
   {
     "id": "S11",
     "titel": "Sluta oroa dig för vad andra gör",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Stoicismen",
     "verktyg": "vemarjag",
     "karna": "Marcus påminde sig om att inte slösa tid på vad andra säger, tänker och håller på med, om det inte rör det gemensamma bästa. Det hindrar dig från att göra något användbart.",
@@ -128,7 +172,10 @@
   {
     "id": "S12",
     "titel": "Zenons skeppsbrott",
-    "teman": ["Mening", "Mod"],
+    "teman": [
+      "Mening",
+      "Mod"
+    ],
     "kalla": "Stoicismen",
     "karna": "Zenon förlorade allt i ett skeppsbrott, gick in i en bokhandel i Aten, läste om Sokrates och grundade stoicismen. En katastrof blev början på hans livsverk.",
     "forklaring": "Mandela fick stöd av Marcus dagböcker under 27 år i fängelse och valde försoning. Viktor Frankl visade att vi kan fylla livet med mening även i de svåraste stunderna. Ingen av dem valde det som hände, men alla valde vad det skulle bli.",
@@ -138,19 +185,27 @@
   {
     "id": "T1",
     "titel": "Wu wei – handling utan tvång",
-    "teman": ["Släppa taget"],
+    "teman": [
+      "Släppa taget"
+    ],
     "kalla": "Taoismen",
     "verktyg": "tvinga",
     "karna": "Wu wei betyder ungefär ”icke-görande” eller ”ansträngningslös handling”. Inte passivitet, utan att handla i takt med situationen, som en dansare som blir dansen.",
     "forklaring": "Mycket löser sig av sig självt, och att ta i ofta gör det värre. Vatten är taoismens favoritbild: mjukt, följsamt, och ändå formar det berg. Wu wei är att märka var kraften redan rör sig och följa med den, i stället för att trycka emot.",
     "praktik": "Märk när du biter ihop eller spänner dig för att få något att hända. Släpp lite. Fråga: Vad vill situationen själv?",
     "fraga": "Var gör du det svårare än det behöver vara?",
-    "citat": { "text": "Tao handlar aldrig med tvång, och ändå finns inget det inte kan göra.", "av": "Lao Tzu, fritt" }
+    "citat": {
+      "text": "Tao handlar aldrig med tvång, och ändå finns inget det inte kan göra.",
+      "av": "Lao Tzu, fritt"
+    }
   },
   {
     "id": "T2",
     "titel": "Bonden som drog i plantorna",
-    "teman": ["Släppa taget", "Gränser"],
+    "teman": [
+      "Släppa taget",
+      "Gränser"
+    ],
     "kalla": "Taoismen",
     "verktyg": "tvinga",
     "karna": "En bonde som sett för många motivationsvideor drog i plantorna för att de skulle växa fortare och vattnade dubbelt så mycket. Han dränkte dem.",
@@ -161,19 +216,27 @@
   {
     "id": "T3",
     "titel": "Den som står på tå står inte stadigt",
-    "teman": ["Gränser"],
+    "teman": [
+      "Gränser"
+    ],
     "kalla": "Taoismen",
     "verktyg": "granser",
     "karna": "Du kan sträcka dig över din förmåga en tid, men till slut betalar du. Livet har gränser, sinnet har inga. Att jaga obegränsade önskningar med en begränsad kropp tömmer dig.",
     "forklaring": "Vi har blivit vår egen hårda ryttare som piskar hästen. Zhuangzi varnade för att låta det gränslösa sinnet styra den begränsade kroppen. Att känna sina gränser är inte svaghet, det är att kunna hålla på länge.",
     "praktik": "Fråga dig på morgonen hur mycket kraft du faktiskt har. Planera dagen efter den, inte efter vad du önskar att du hade.",
     "fraga": "Var står du på tå just nu?",
-    "citat": { "text": "Den som står på tå står inte stadigt. Den som rusar före kommer inte långt.", "av": "Lao Tzu, fritt" }
+    "citat": {
+      "text": "Den som står på tå står inte stadigt. Den som rusar före kommer inte långt.",
+      "av": "Lao Tzu, fritt"
+    }
   },
   {
     "id": "T4",
     "titel": "Gula kejsaren",
-    "teman": ["Kontroll", "Gränser"],
+    "teman": [
+      "Kontroll",
+      "Gränser"
+    ],
     "kalla": "Taoismen",
     "karna": "När kejsaren styrde mindre blomstrade landet. Problemet var hans ständiga inblandning.",
     "forklaring": "Kejsaren skämde först bort sig själv och blev slö, sedan arbetade han sig till utmattning och blev ett vrak. Han drog sig tillbaka, vilade och drömde om ett land som fungerade utan tvång. Han insåg att problemet var hans ständiga inblandning. Ibland är det bästa du kan göra för en situation att kliva lite åt sidan.",
@@ -183,7 +246,9 @@
   {
     "id": "T5",
     "titel": "Kocken Ding – följ verklighetens struktur",
-    "teman": ["Släppa taget"],
+    "teman": [
+      "Släppa taget"
+    ],
     "kalla": "Taoismen",
     "verktyg": "tvinga",
     "karna": "Kocken Ding hade samma kniv i nitton år, för han följde de naturliga linjerna i stället för att hugga. Vid motstånd: ta inte automatiskt i hårdare. Sakta ner, förstå, anpassa.",
@@ -194,7 +259,9 @@
   {
     "id": "T6",
     "titel": "Sömn kan inte tvingas",
-    "teman": ["Släppa taget"],
+    "teman": [
+      "Släppa taget"
+    ],
     "kalla": "Taoismen",
     "verktyg": "tvinga",
     "karna": "Sömn, andra människor och lycka går inte att tvinga. Ju hårdare du försöker somna, desto vakare blir du.",
@@ -205,7 +272,9 @@
   {
     "id": "T7",
     "titel": "Mikrostyr inte ditt liv",
-    "teman": ["Kontroll"],
+    "teman": [
+      "Kontroll"
+    ],
     "kalla": "Taoismen",
     "karna": "Vi mäter steg, kalorier och rutiner för att optimera allt, och glömmer att leva. Lita lite mer på processen och på människorna omkring dig.",
     "forklaring": "Kanske är det kontrollbehovet självt som skapar molnet som döljer solen. Mätning kan vara ett stöd, men när den blir ett mål i sig börjar livet kännas som ett projekt som aldrig blir klart. Taoismen påminner om att det mesta som växer gör det utan att någon mäter det.",
@@ -215,7 +284,10 @@
   {
     "id": "T8",
     "titel": "Snickaren Qing – släpp manuset",
-    "teman": ["Släppa taget", "Relationer"],
+    "teman": [
+      "Släppa taget",
+      "Relationer"
+    ],
     "kalla": "Taoismen",
     "karna": "Qing gick ut i skogen, hittade rätt trä och lät klockstället växa fram ur det han såg. Han tvingade inte på träet en färdig form.",
     "forklaring": "Så kan vi också göra i relationer: hoppas, men vara öppna för vem den andra faktiskt är, i stället för att följa manuset i huvudet. När vi har en färdig bild av hur någon ska vara blir vi ständigt besvikna, och missar den verkliga människan framför oss.",
@@ -225,7 +297,9 @@
   {
     "id": "T9",
     "titel": "Dejten du inte hann förbereda",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Taoismen",
     "karna": "När vi överförbereder och fixerar vid resultatet blir vi nervösa och spelade. Utan tid att överanalysera finns bara du, närvarande.",
     "forklaring": "Många känner igen det: mötet man inte hann oroa sig för blev det bästa. När resultatet inte längre håller oss i ett järngrepp kan vi röra oss fritt. Förberedelse är bra, men det finns en punkt där den slutar hjälpa och börjar ta över.",
@@ -235,7 +309,10 @@
   {
     "id": "T10",
     "titel": "Det okarvade blocket",
-    "teman": ["Vara sig själv", "Perspektiv"],
+    "teman": [
+      "Vara sig själv",
+      "Perspektiv"
+    ],
     "kalla": "Taoismen",
     "karna": "Egot fyller luckorna med fördomar och övertygelser och stänger oss från det som verkligen händer. Lao Tzu ville att vi skulle återvända till ett obearbetat tillstånd.",
     "forklaring": "Det okarvade blocket är trä innan någon har bestämt vad det ska bli. Lao Tzu menade att vi behöver lära om något varje dag, inte bara lära nytt. Zhuangzi kallade det hjärtats fasta: att släppa förutfattade meningar för att kunna ta emot det som faktiskt är.",
@@ -245,41 +322,58 @@
   {
     "id": "T11",
     "titel": "Försök inte vara något annat",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Taoismen",
     "verktyg": "vemarjag",
     "karna": "Tusenfotingen avundas ormen, ormen avundas vinden, men vinden hindras av ett finger. Allt har sina egenskaper, inget är bättre, bara omdömet gör det så.",
     "forklaring": "Jämförelsen är ett av de säkraste sätten att bli olycklig. Varje egenskap har sin styrka och sin gräns. När du försöker vara något annat än du är tappar du dina egna styrkor på vägen, och vinner sällan de andras.",
     "praktik": "Skriv tre egenskaper du har som du ibland önskar bort. Skriv vad var och en också kan vara bra för.",
     "fraga": "Vem jämför du dig med, och vad missar du hos dig själv då?",
-    "citat": { "text": "När människor ser något som vackert skapas fulhet. När de ser något som gott skapas ont.", "av": "Lao Tzu, fritt" }
+    "citat": {
+      "text": "När människor ser något som vackert skapas fulhet. När de ser något som gott skapas ont.",
+      "av": "Lao Tzu, fritt"
+    }
   },
   {
     "id": "T12",
     "titel": "Att jaga lycka gör oss olyckliga",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "Taoismen",
     "karna": "Pengar, status, berömmelse, prenumeranter. Den ständiga jakten på lycka är skälet till att vi inte är lyckliga.",
     "forklaring": "Taoisterna föreslog mittens väg: att inte sträcka sig bortom sin förmåga, och att låta förnöjsamhet vara den verkliga lyckan. Det betyder inte att sluta vilja något, utan att inte göra lyckan beroende av att få det.",
     "praktik": "Lägg märke till ett ögonblick idag när du redan har det bra, utan att något behöver ändras.",
     "fraga": "Vad jagar du som du tror ska göra dig lycklig?",
-    "citat": { "text": "Följ mitten, håll dig till det beständiga, så håller du dig hel.", "av": "Zhuangzi, fritt" }
+    "citat": {
+      "text": "Följ mitten, håll dig till det beständiga, så håller du dig hel.",
+      "av": "Zhuangzi, fritt"
+    }
   },
   {
     "id": "T13",
     "titel": "Förbättra inte världen från moralens höjder",
-    "teman": ["Perspektiv"],
+    "teman": [
+      "Perspektiv"
+    ],
     "kalla": "Taoismen",
     "karna": "Yen Hui ville åka och läxa upp en tyrann. Konfucius avrådde: ingen vill ha en besserwisser som kommer utifrån. Först hjärtats fasta, att lyssna och förstå, sedan kan man hjälpa.",
     "forklaring": "Viljan att rätta andra kommer ofta från ett gott ställe, men den landar sällan väl. Människor förändras när de känner sig förstådda, inte när de blir tillrättavisade. Att lyssna först är inte att ge upp sina värderingar, utan att ge dem en chans att nå fram.",
     "praktik": "Nästa gång du vill rätta någon: ställ en fråga först, och lyssna klart på svaret.",
     "fraga": "Vem vill du förändra, och har du förstått hen först?",
-    "citat": { "text": "Världen är ett heligt kärl och kan inte kontrolleras. Försöker du gör du det bara värre.", "av": "Lao Tzu, fritt" }
+    "citat": {
+      "text": "Världen är ett heligt kärl och kan inte kontrolleras. Försöker du gör du det bara värre.",
+      "av": "Lao Tzu, fritt"
+    }
   },
   {
     "id": "J1",
     "titel": "Kärlek eller rädsla",
-    "teman": ["Mod"],
+    "teman": [
+      "Mod"
+    ],
     "kalla": "Jim Carrey",
     "verktyg": "radsla",
     "karna": "Rädslan kommer att vara med i ditt liv, men du bestämmer hur mycket. Allt som finns är det som händer nu och besluten vi tar, och de bygger antingen på kärlek eller rädsla.",
@@ -290,7 +384,10 @@
   {
     "id": "J2",
     "titel": "Man kan misslyckas med det man inte vill också",
-    "teman": ["Mening", "Mod"],
+    "teman": [
+      "Mening",
+      "Mod"
+    ],
     "kalla": "Jim Carrey",
     "verktyg": "riktning",
     "karna": "Carreys pappa kunde ha blivit komiker men valde ett tryggt jobb som revisor och blev uppsagd. Du kan misslyckas med det du inte vill, så du kan lika gärna chansa på det du älskar.",
@@ -301,7 +398,9 @@
   {
     "id": "J3",
     "titel": "Hur vill du tjäna världen?",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "Jim Carrey",
     "verktyg": "riktning",
     "karna": "Vad behöver andra som din talang kan ge? Det är allt du behöver lista ut. Effekten du har på andra är den mest värdefulla valutan.",
@@ -312,7 +411,9 @@
   {
     "id": "J4",
     "titel": "Reset-knappen",
-    "teman": ["Nuet"],
+    "teman": [
+      "Nuet"
+    ],
     "kalla": "Jim Carrey",
     "verktyg": "reset",
     "karna": "”Jag är alltid i början.” När reset-knappen fungerar i ditt liv finns ingen historia sinnet kan skapa som är lika lockande.",
@@ -323,7 +424,9 @@
   {
     "id": "J5",
     "titel": "Rädslan skriver manuset ”Jag räcker aldrig till”",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Jim Carrey",
     "karna": "Våra ögon är inte bara åskådare utan också projektorer som visar en andra film ovanpå verkligheten. Rädslan skriver manuset.",
     "forklaring": "Egot säger att någon alltid är bättre och att du aldrig får vila, och lockar med det du redan har. Filmen är så välbekant att den känns som verkligheten. Men den går att se som just en film, och då tappar den en del av sin makt.",
@@ -333,7 +436,9 @@
   {
     "id": "J6",
     "titel": "Släpp rustningen",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Jim Carrey",
     "verktyg": "vemarjag",
     "karna": "För att hitta verklig frid måste du släppa rustningen. Behovet av att bli accepterad kan göra dig osynlig.",
@@ -344,7 +449,10 @@
   {
     "id": "J7",
     "titel": "Öppna dörren i huvudet",
-    "teman": ["Mening", "Släppa taget"],
+    "teman": [
+      "Mening",
+      "Släppa taget"
+    ],
     "kalla": "Jim Carrey",
     "karna": "Låt universum veta vad du vill och arbeta mot det, men släpp hur det ska gå till. Ditt jobb är att öppna dörren i huvudet, och när den öppnas i verkligheten, gå igenom den.",
     "forklaring": "Det här är en fin balans mellan vilja och släppa. Du bestämmer riktningen och gör ditt arbete, men du låter bli att låsa fast dig vid exakt hur det ska ske. Missar du en dörr öppnas fler. Det som krävs är att du märker dem.",
@@ -354,7 +462,9 @@
   {
     "id": "J8",
     "titel": "Livet händer för dig",
-    "teman": ["Perspektiv"],
+    "teman": [
+      "Perspektiv"
+    ],
     "kalla": "Jim Carrey",
     "verktyg": "hindret",
     "karna": "Carrey säger själv att han inte vet om det är sant att livet händer för en och inte mot en. Han gör ett medvetet val att se utmaningar som något nyttigt, för att kunna hantera dem på bästa sätt.",
@@ -365,7 +475,9 @@
   {
     "id": "J9",
     "titel": "Tro, inte hopp",
-    "teman": ["Mod"],
+    "teman": [
+      "Mod"
+    ],
     "kalla": "Jim Carrey",
     "karna": "Ta en chans på tro, inte religion utan tro. Hoppet tigger, tron handlar. Hoppet går genom elden, tron hoppar över den.",
     "forklaring": "Hopp är att vänta på att något ska hända. Tro, i Carreys mening, är att agera som om det kan hända, utan garantier. Det är en mer aktiv hållning: du slutar vänta på tecken och tar ett steg.",
@@ -375,7 +487,9 @@
   {
     "id": "J10",
     "titel": "Slappna av och dröm fram ett gott liv",
-    "teman": ["Släppa taget"],
+    "teman": [
+      "Släppa taget"
+    ],
     "kalla": "Jim Carrey",
     "karna": "Ibland är hela poängen bara att slappna av. Och glöm inte din lekfullhet.",
     "forklaring": "Allt behöver inte vara arbete, utveckling eller övning. Den som alltid försöker förbättra sig glömmer ibland att leva det liv som redan finns. Lekfullhet är inte ett avbrott från det viktiga, det är en del av det.",
@@ -385,7 +499,9 @@
   {
     "id": "B1",
     "titel": "”Don’t try”",
-    "teman": ["Ärlighet"],
+    "teman": [
+      "Ärlighet"
+    ],
     "kalla": "Charles Bukowski",
     "verktyg": "arlighet",
     "karna": "På Bukowskis gravsten står ”Don’t try”. Att ”försöka” låter som ansträngning, men är ofta det mest subtila sättet att undvika. Antingen gör man, eller så släpper man det ärligt.",
@@ -396,7 +512,9 @@
   {
     "id": "B2",
     "titel": "Ärlighet framför perfektion",
-    "teman": ["Ärlighet"],
+    "teman": [
+      "Ärlighet"
+    ],
     "kalla": "Charles Bukowski",
     "verktyg": "arlighet",
     "karna": "Bukowskis styrka var inte att övervinna allt, utan att vara skoningslöst ärlig om sig själv, även det värsta. Framgång kommer ofta inte av att göra allt rätt, utan av att vara bekväm med att ha fel.",
@@ -407,7 +525,9 @@
   {
     "id": "B3",
     "titel": "Mening kostar",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "Charles Bukowski",
     "verktyg": "riktning",
     "karna": "Man får inte kärlek utan hjärtesorg, storhet utan smärta, mening utan uppoffring. Att hitta sitt syfte är ingen spa-helg, det är en process genom eld.",
@@ -418,7 +538,9 @@
   {
     "id": "B4",
     "titel": "Det man inte kan låta bli",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "Charles Bukowski",
     "verktyg": "riktning",
     "karna": "De viktigaste valen känns inte som val, de känns som om de valt oss. Syfte är inte något coolt att visa upp, utan något du känner dig kallad till även när du önskar att du slapp.",
@@ -429,7 +551,9 @@
   {
     "id": "B5",
     "titel": "Lev i stället för att försöka",
-    "teman": ["Mod"],
+    "teman": [
+      "Mod"
+    ],
     "kalla": "Charles Bukowski",
     "karna": "Många klagar på att de inte gjort något med sina liv och väntar på att någon ska säga emot. Lev, kämpa, älska, sörj, misslyckas. Går du in för något, gå hela vägen.",
     "forklaring": "Att halvhjärtat göra något är ofta tyngre än att antingen göra det helt eller inte alls. Hela vägen betyder inte att offra allt, utan att vara helt där när du är där.",
@@ -439,7 +563,10 @@
   {
     "id": "B6",
     "titel": "Det sena genombrottet",
-    "teman": ["Mod", "Mening"],
+    "teman": [
+      "Mod",
+      "Mening"
+    ],
     "kalla": "Charles Bukowski",
     "karna": "Efter trettio år av avslag och ett tråkigt jobb på posten valde Bukowski vid 50 att hellre svälta som författare än bli galen på posten. Det är aldrig för sent.",
     "forklaring": "Vi har en tendens att tro att vissa dörrar stängs med åldern. En del gör det, men långt färre än vi tror. Det som krävs är inte att vara ung, utan att vara villig att börja.",
@@ -449,7 +576,9 @@
   {
     "id": "C1",
     "titel": "Biljett till cirkusen",
-    "teman": ["Perspektiv"],
+    "teman": [
+      "Perspektiv"
+    ],
     "kalla": "George Carlin",
     "verktyg": "iakttagare",
     "karna": "Carlin såg världen från en distans, som publik med anteckningsblock. Han gav upp att ha något känslomässigt i potten för hur allt skulle sluta, och det gav honom frihet att se allt med förundran och medlidande.",
@@ -460,7 +589,9 @@
   {
     "id": "C2",
     "titel": "Älska människor en och en",
-    "teman": ["Relationer"],
+    "teman": [
+      "Relationer"
+    ],
     "kalla": "George Carlin",
     "verktyg": "iakttagare",
     "karna": "Som individer är människor underbara, man ser hela universum i deras ögon. I grupp offrar de ofta individens skönhet för gruppens skull.",
@@ -471,7 +602,9 @@
   {
     "id": "C3",
     "titel": "Ändra dig själv först",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "George Carlin",
     "karna": "Carlin menade att vi inte ens lärt oss ta hand om varandra än. Förändringen börjar hos dig själv, inte i stora gester.",
     "forklaring": "Det är lättare att ha åsikter om världen än att ändra hur man själv bemöter sin granne. Men det är där det börjar, och det är där du faktiskt har makt.",
@@ -481,7 +614,9 @@
   {
     "id": "C4",
     "titel": "Saker är ingenting",
-    "teman": ["Mening"],
+    "teman": [
+      "Mening"
+    ],
     "kalla": "George Carlin",
     "karna": "Större bil, nyare pryl, mer glänsande saker. Grannens större truck. Allt det är ingenting jämfört med de gåvor vi redan fått: tanken, språket, förmågan att skapa.",
     "forklaring": "Carlin kunde göra hela föreställningar om vår relation till prylar. Under skämten fanns en allvarlig poäng: vi har redan fått det mest värdefulla, och vi lägger ofta vår tid på att jaga det minst värdefulla.",
@@ -491,7 +626,9 @@
   {
     "id": "C5",
     "titel": "Humorn som frihet",
-    "teman": ["Perspektiv"],
+    "teman": [
+      "Perspektiv"
+    ],
     "kalla": "George Carlin",
     "verktyg": "iakttagare",
     "karna": "Under cynikern finns ofta en besviken idealist, sade Carlin om sig själv. Humor kan vara ett sätt att stå ut och samtidigt se klart.",
@@ -502,7 +639,9 @@
   {
     "id": "V1",
     "titel": "Trädet och frukten",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Att vara sig själv",
     "verktyg": "vemarjag",
     "karna": "En bartender säger till Himari: är du fäst vid vad andra tycker blir du aldrig dig själv, och att vara sig själv är det enda verkligt användbara man kan göra. Ett träd ger frukt och syre bara genom att vara ett träd.",
@@ -513,7 +652,9 @@
   {
     "id": "V2",
     "titel": "Säkerhet i fängelse är ingen säkerhet",
-    "teman": ["Vara sig själv"],
+    "teman": [
+      "Vara sig själv"
+    ],
     "kalla": "Att vara sig själv",
     "verktyg": "vemarjag",
     "karna": "Att vara sig själv kräver att man vågar göra andra besvikna. Om en relation bara håller så länge du uppfyller någons förväntningar är det ingen riktig relation, du är fånge i deras bild av dig.",
@@ -524,12 +665,103 @@
   {
     "id": "V3",
     "titel": "Bli fri, så kommer frukten",
-    "teman": ["Vara sig själv", "Mening"],
+    "teman": [
+      "Vara sig själv",
+      "Mening"
+    ],
     "kalla": "Att vara sig själv",
     "verktyg": "vemarjag",
     "karna": "Frågan är inte hur du skapar något värdefullt, utan hur du blir fri. När trädet bryter sig fri bär det frukt av sig självt. Vi är mer än ett ord, en roll eller våra minnen.",
     "forklaring": "Vi frågar ofta hur vi ska bli mer produktiva, mer betydelsefulla, mer till nytta. Bartenderns svar vänder på det: bli fri först. Det som är värdefullt i dig kommer fram när det inte längre trycks ner.",
     "praktik": "Skriv tre roller du har. Skriv sedan vem du är bortom dem.",
     "fraga": "Vad skulle du bli fri från, om du fick välja en sak?"
+  },
+  {
+    "id": "O1",
+    "titel": "Gå hela vägen",
+    "teman": [
+      "Mod"
+    ],
+    "kalla": "Charles Bukowski",
+    "karna": "Bukowski menade att om man ska göra något ska man gå hela vägen, annars ska man inte börja. Det kan kosta bekvämlighet, relationer och trygghet, men det är det enda som verkligen förändrar.",
+    "forklaring": "Halva vägen är ofta det tyngsta alternativet: du betalar priset för att ha börjat men får aldrig det som väntar på andra sidan. Att gå hela vägen betyder inte att offra allt utan eftertanke, utan att bestämma sig, och sedan sluta förhandla med sig själv varje dag.",
+    "praktik": "Välj en sak. Skriv vad hela vägen skulle betyda. Gör nästa steg idag, utan att förhandla.",
+    "fraga": "Var går du bara halva vägen?"
+  },
+  {
+    "id": "O2",
+    "titel": "Öva på det du fruktar",
+    "teman": [
+      "Mod"
+    ],
+    "kalla": "Stoicismen",
+    "karna": "Seneca rådde att ibland leva några dagar med enkel mat och enkla kläder och fråga sig: ”Var det detta jag var rädd för?” Den som övar på obehag blir fri från rädslan för det.",
+    "forklaring": "Rädslan för obehag är ofta större än obehaget självt. Genom att frivilligt och i små doser utsätta dig för det du helst slipper krymper rädslan, och du märker att du klarar mer än du trodde. Det är inte självplågeri, utan träning i frihet.",
+    "praktik": "Välj ett litet obehag: kall dusch, enkel mat, ingen musik. Gör det medvetet, och fråga efteråt: Var det detta jag var rädd för?",
+    "fraga": "Vilket obehag skulle du kunna öva på?",
+    "citat": {
+      "text": "Var det detta jag var rädd för?",
+      "av": "Seneca, fritt"
+    }
+  },
+  {
+    "id": "O3",
+    "titel": "Disciplin är frihet",
+    "teman": [
+      "Mening"
+    ],
+    "kalla": "Stoicismen",
+    "karna": "För stoikerna var självbehärskning inte ett straff, utan vägen till frihet. Den som styrs av varje impuls är inte fri.",
+    "forklaring": "Vi tänker ofta på frihet som att få göra vad man vill. Stoikerna såg det tvärtom: den som inte kan låta bli är en slav under sina vanor. Disciplin är att själv välja vad som får styra.",
+    "praktik": "Lägg märke till en impuls idag. Vänta tio sekunder innan du följer den. Välj sedan.",
+    "fraga": "Vilken impuls styr dig mest just nu?"
+  },
+  {
+    "id": "O4",
+    "titel": "Miljön slår viljan",
+    "teman": [
+      "Kontroll"
+    ],
+    "kalla": "Omställningen",
+    "karna": "Vilja tar slut, men en förberedd miljö fortsätter verka. Det du inte har hemma kan du inte falla för. Telefonen som laddas i köket kan inte väcka dig.",
+    "forklaring": "Viljestyrka är en begränsad resurs som tar slut när du är trött, stressad eller ledsen. Miljön finns kvar oavsett. Därför är det klokare att förändra omgivningen en gång än att kämpa mot den varje dag.",
+    "praktik": "Gå igenom hemmet och telefonen. Ta bort en sak som drar dig tillbaka till autopiloten.",
+    "fraga": "Vad i din miljö drar dig tillbaka till autopiloten?"
+  },
+  {
+    "id": "O5",
+    "titel": "Ursäkt eller orsak?",
+    "teman": [
+      "Ärlighet"
+    ],
+    "kalla": "Omställningen",
+    "karna": "En ursäkt förklarar varför det inte var ditt fel. En orsak förklarar vad som hände så att du kan ändra det. Bara orsaken hjälper dig.",
+    "forklaring": "Ursäkten skyddar självbilden men lämnar allt som det var. Orsaken kräver ärlighet men ger dig något att göra. ”Jag hann inte” är en ursäkt. ”Jag lade passet sist på dagen och då var jag slut” är en orsak.",
+    "praktik": "Nästa gång du inte gör det du lovat: skriv ursäkten, stryk den, och skriv orsaken.",
+    "fraga": "Vilken ursäkt har du använt mest den senaste tiden?"
+  },
+  {
+    "id": "O6",
+    "titel": "Strikt mot vanan, snäll mot människan",
+    "teman": [
+      "Känslor"
+    ],
+    "kalla": "Omställningen",
+    "karna": "Det går att ha höga krav utan att hata sig själv. Forskning om självmedkänsla visar att den som är vänlig mot sig själv efter ett misslyckande oftare försöker igen.",
+    "forklaring": "Skam får oss att gömma oss och ge upp. Ansvar får oss att analysera och fortsätta. Var hård mot beteendet och mild mot människan som gör det, ungefär som en bra tränare.",
+    "praktik": "När du misslyckas: säg det rakt, utan förolämpningar. ”Jag missade passet. Det var för sent. Imorgon kl. 7.”",
+    "fraga": "Hur kan du ställa höga krav på dig själv utan att trycka ner dig?"
+  },
+  {
+    "id": "O7",
+    "titel": "Struktur skapar lugn",
+    "teman": [
+      "Släppa taget"
+    ],
+    "kalla": "Taoismen",
+    "karna": "Zenkloster har strikta scheman: samma tid för att vakna, meditera, äta och arbeta. Strukturen tar bort tusen små beslut och lämnar utrymme för stillhet.",
+    "forklaring": "Att inte tvinga livet kräver ofta att man först har ordning på sig själv. Taoismens ”sluta tvinga” handlar om att sluta tvinga världen och andra, inte om att slippa disciplin. Fasta rutiner frigör kraft till det som faktiskt betyder något.",
+    "praktik": "Bestäm tre saker som ska ske på samma tid varje dag. Sluta fundera på dem.",
+    "fraga": "Vilka beslut skulle du slippa om du hade fasta rutiner?"
   }
 ]

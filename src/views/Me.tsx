@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { ArrowDown, ArrowUp, BarChart3, ChevronRight, Compass, Heart, Info, LifeBuoy, Plus, Settings as Cog, Trash2 } from 'lucide-react';
+import { ArrowDown, ArrowUp, BarChart3, ChevronRight, Compass, Flame, Heart, Info, LifeBuoy, Plus, Settings as Cog, Trash2 } from 'lucide-react';
 import { db, getSettings, uid, updateSettings } from '../lib/db';
 import { addDays, dateKey, longDate, shortDate } from '../lib/dates';
 import { ENTRY_TYPE_LABEL, TEXTS, toolById } from '../lib/content';
@@ -18,6 +18,7 @@ declare const __APP_VERSION__: string;
 export function MeHome() {
   const days = useLiveQuery(() => db.days.count(), []);
   const links = [
+    { to: '/omstallning', icon: <Flame size={22} />, label: 'Omställningen', sub: 'Åtta veckor som förändrar på riktigt' },
     { to: '/jag/riktning', icon: <Compass size={22} />, label: 'Min riktning', sub: 'Det du älskar, och hur du vill tjäna världen' },
     { to: '/jag/varderingar', icon: <Heart size={22} />, label: 'Mina värderingar', sub: 'Med dina egna ord' },
     { to: '/jag/statistik', icon: <BarChart3 size={22} />, label: 'Hur det har gått', sub: 'Mild statistik. Ingen räknar.' },

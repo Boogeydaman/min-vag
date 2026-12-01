@@ -16,6 +16,11 @@ export function ToolsList() {
         <h1>Verktyg</h1>
         <p className="muted">För stunder när livet skaver. En fråga i taget, allt sparas i dagboken.</p>
       </header>
+      <button className="card card-link clay" style={{ marginBottom: 16 }} onClick={() => go('/omstallning')}>
+        <div className="muted small">Program</div>
+        <h3 style={{ margin: '2px 0' }}>Omställningen</h3>
+        <p style={{ margin: 0 }}>Åtta veckor. Fasta krav, inga flyktvägar.</p>
+      </button>
       <div className="list card" style={{ padding: '4px 16px' }}>
         {TOOLS.map((t, i) => (
           <a key={t.id} href={`#/verktyg/${t.id}`} className="list-item" onClick={(e) => { e.preventDefault(); go(`/verktyg/${t.id}`); }}>

@@ -11,6 +11,7 @@ import { Empty, MoodPicker, Sheet, TopBar, toast } from '../components/ui';
 import type { Entry, Lesson, Mood } from '../lib/types';
 
 function entryName(e: Entry) {
+  if (e.type === 'omstallning') return e.title ?? 'Omställningen';
   return toolById(e.toolId)?.namn ?? (e.type === 'fritt' ? (e.title && e.title !== 'Fritt' ? e.title : 'Fritt inlägg') : ENTRY_TYPE_LABEL[e.type]);
 }
 

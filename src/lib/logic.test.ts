@@ -12,7 +12,8 @@ describe('innehåll', () => {
       ...Array.from({ length: 10 }, (_, i) => `J${i + 1}`),
       ...Array.from({ length: 6 }, (_, i) => `B${i + 1}`),
       ...Array.from({ length: 5 }, (_, i) => `C${i + 1}`),
-      ...Array.from({ length: 3 }, (_, i) => `V${i + 1}`)
+      ...Array.from({ length: 3 }, (_, i) => `V${i + 1}`),
+      ...Array.from({ length: 7 }, (_, i) => `O${i + 1}`)
     ];
     expect(ids).toEqual(expected);
     for (const l of LESSONS) {

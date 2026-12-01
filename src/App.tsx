@@ -16,6 +16,12 @@ import { Journal, EntryEditor } from './views/Journal';
 import { Library, LessonDetail, LessonEditor } from './views/Library';
 import { MeHome, DirectionPage, ValuesPage, StatsPage, SettingsPage, AboutPage, SupportPage } from './views/Me';
 import { LockScreen } from './views/Lock';
+import { Hub, ContractPage, WhyPage, PausePage, QuitPage } from './omstallning/Hub';
+import { Dag0 } from './omstallning/Dag0';
+import { TaskPage, ChallengePage, TimerPage } from './omstallning/Task';
+import { ReportPage } from './omstallning/Report';
+import { ProgressPage, BaselinePage, LifeWeeksPage } from './omstallning/Progress';
+import { pauseForWellbeing, syncProgram } from './omstallning/data';
 
 const TABS = [
   { path: '/idag', label: 'Idag', icon: Sun },
@@ -79,6 +85,22 @@ function Screen({ parts, query }: { parts: string[]; query: URLSearchParams }) {
       if (b === 'nytt') return <LessonEditor />;
       if (b === 'redigera' && c) return <LessonEditor id={c} />;
       return b ? <LessonDetail id={b} /> : <Library />;
+    case 'omstallning':
+      switch (b) {
+        case 'dag0': return <Dag0 />;
+        case 'uppgift': return <TaskPage />;
+        case 'utmaning': return <ChallengePage />;
+        case 'timer': return <TimerPage />;
+        case 'rapport': return <ReportPage />;
+        case 'framsteg': return <ProgressPage />;
+        case 'grundniva': return <BaselinePage />;
+        case 'livsveckor': return <LifeWeeksPage />;
+        case 'kontrakt': return <ContractPage />;
+        case 'varfor': return <WhyPage />;
+        case 'paus': return <PausePage />;
+        case 'avsluta': return <QuitPage />;
+        default: return <Hub />;
+      }
     case 'jag':
       switch (b) {
         case 'riktning': return <DirectionPage />;
@@ -97,11 +119,18 @@ function Screen({ parts, query }: { parts: string[]; query: URLSearchParams }) {
 export default function App() {
   const { parts, query, path } = useRoute();
   const locked = useUI((s) => s.locked);
+  const crisis = useUI((s) => s.crisisNotice);
+
+  // Hälsa går före programmet: pausa Omställningens krav om något tyder på att du mår mycket dåligt.
+  useEffect(() => {
+    if (crisis) void pauseForWellbeing();
+  }, [crisis]);
   useTheme();
   usePinLock();
 
   useEffect(() => {
     void markOpened();
+    void syncProgram();
     void setupBackButton({
       closeOverlay: () => {
         const ui = getUI();
